@@ -1,0 +1,26 @@
+#building-container {
+  display: flex;
+  flex-direction: column-reverse;
+  border: 1px dotted #333;
+  background-color: #fff;
+  padding: 10px;
+  height: 80vh;
+  width: 50vw;
+  min-width: 300px;
+  overflow-y: auto; /* scroll if there are many floors */
+}
+
+#ground {
+  height: 20px;
+  background-color: #444;
+  width: 100%;
+  margin-top: 5px;
+}
+
+#apartment-building {
+  display: flex;
+  border: 2px solid #666;
+  background-color: #e0e0e0;
+  padding: 10px;
+  gap: 10px;
+}
